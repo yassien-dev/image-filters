@@ -1,0 +1,22 @@
+# Binaries and build output
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+image-filters
+build/
+cmake-build-*/
+
+# Course-provided library (not part of this repo)
+Image_Class.h
+stb_image*.h
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
